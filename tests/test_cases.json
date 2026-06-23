@@ -1,0 +1,95 @@
+[
+  {
+    "test_id": "TC001",
+    "test_name": "Kiểm tra truy cập trang chủ Google",
+    "category": "Navigation",
+    "priority": "HIGH",
+    "steps": [
+      {
+        "action": "navigate",
+        "url": "https://www.google.com"
+      },
+      {
+        "action": "verify",
+        "by": "name",
+        "value": "q",
+        "description": "Kiểm tra ô tìm kiếm tồn tại"
+      }
+    ]
+  },
+  {
+    "test_id": "TC002",
+    "test_name": "Kiểm tra tìm kiếm Google",
+    "category": "Functional",
+    "priority": "HIGH",
+    "steps": [
+      {
+        "action": "navigate",
+        "url": "https://www.google.com"
+      },
+      {
+        "action": "input",
+        "by": "name",
+        "value": "q",
+        "text": "AutoTestPro testing tool",
+        "description": "Nhập từ khóa tìm kiếm"
+      },
+      {
+        "action": "wait",
+        "seconds": 2
+      }
+    ]
+  },
+  {
+    "test_id": "TC003",
+    "test_name": "Kiểm tra đăng nhập mẫu",
+    "category": "Authentication",
+    "priority": "MEDIUM",
+    "steps": [
+      {
+        "action": "navigate",
+        "url": "https://example.com/login"
+      },
+      {
+        "action": "input",
+        "by": "id",
+        "value": "username",
+        "text": "testuser@example.com",
+        "description": "Nhập email đăng nhập"
+      },
+      {
+        "action": "input",
+        "by": "id",
+        "value": "password",
+        "text": "TestPass123!",
+        "description": "Nhập mật khẩu"
+      },
+      {
+        "action": "click",
+        "by": "id",
+        "value": "login-button",
+        "description": "Click nút đăng nhập"
+      },
+      {
+        "action": "wait",
+        "seconds": 3
+      }
+    ]
+  },
+  {
+    "test_id": "TC004",
+    "test_name": "Kiểm tra responsive design",
+    "category": "UI/UX",
+    "priority": "LOW",
+    "steps": [
+      {
+        "action": "navigate",
+        "url": "https://example.com"
+      },
+      {
+        "action": "wait",
+        "seconds": 2
+      }
+    ]
+  }
+]

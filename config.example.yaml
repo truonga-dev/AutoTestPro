@@ -1,0 +1,31 @@
+# AutoTestPro Example Configuration
+testing:
+  browser: "chrome"
+  headless: false
+  timeout: 30
+  retry_count: 3
+
+web:
+  base_url: "https://example.com"
+  screenshot_on_failure: true
+
+api:
+  base_url: "https://api.example.com"
+  auth_token: "YOUR_TOKEN_HERE"
+
+security:
+  scan_depth: 3
+  check_sql_injection: true
+  check_xss: true
+  check_csrf: true
+  check_headers: true
+
+reports:
+  output_dir: "./reports"
+  format: ["html", "json", "excel"]
+
+email:
+  smtp_server: "smtp.gmail.com"
+  smtp_port: 587
+  sender: "your-email@gmail.com"
+  recipients: ["dev@example.com"]
