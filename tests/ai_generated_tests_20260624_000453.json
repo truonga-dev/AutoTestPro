@@ -1,0 +1,70 @@
+{
+  "generated_by": "AI Test Generator",
+  "generated_at": "2026-06-24T00:04:53.768119",
+  "url": "https://portfolio-t7a105.vercel.app/",
+  "analysis_summary": {
+    "title": "Truong A - Portfolio",
+    "forms_count": 0,
+    "links_count": 0,
+    "elements": {}
+  },
+  "total_test_cases": 3,
+  "test_cases": [
+    {
+      "test_id": "AI_001",
+      "test_name": "Page Load Verification",
+      "category": "Functional",
+      "priority": "HIGH",
+      "steps": [
+        {
+          "action": "navigate",
+          "url": "https://portfolio-t7a105.vercel.app/"
+        },
+        {
+          "action": "verify_title",
+          "expected": "Truong A - Portfolio"
+        },
+        {
+          "action": "wait",
+          "seconds": 2
+        }
+      ]
+    },
+    {
+      "test_id": "AI_002",
+      "test_name": "Responsive Design Check",
+      "category": "UI/UX",
+      "priority": "MEDIUM",
+      "steps": [
+        {
+          "action": "navigate",
+          "url": "https://portfolio-t7a105.vercel.app/"
+        },
+        {
+          "action": "check_responsive"
+        }
+      ]
+    },
+    {
+      "test_id": "AI_003",
+      "test_name": "SEO Basic Check",
+      "category": "SEO",
+      "priority": "MEDIUM",
+      "steps": [
+        {
+          "action": "navigate",
+          "url": "https://portfolio-t7a105.vercel.app/"
+        },
+        {
+          "action": "verify_element",
+          "by": "CSS_SELECTOR",
+          "value": "meta[name='description']"
+        },
+        {
+          "action": "verify_title",
+          "expected": ""
+        }
+      ]
+    }
+  ]
+}
